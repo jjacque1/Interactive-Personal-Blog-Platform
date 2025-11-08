@@ -10,30 +10,24 @@
   <body>
     <div class="postContainer">
       <form action="" id="postForm">
-        <div>
+        
+        <div class="input-control">
           <input type="text" id="title" placeholder="Title" />
-          <span id="titleSpan"></span>
+          <span class="error"></span>
         </div>
-        <div>
+        <div class="input-control">
           <textarea
             name="content"
             id="postContent"
             placeholder="Write post here"
           ></textarea>
-          <span id="postContentSpan"></span>
+          <span class="error"></span>
         </div>
         <button id="addPostBtn">Add Post</button>
       </form>
     </div>
     <div id="blogPostListContainer">
-      <ul id="blogPostLists">
-        <!-- <li class="template">
-            <h3>Title</h3>
-            <p class="template-para">Lorem ipsum dolor sit amet consectetur adipisicing elit. Omnis ipsum consequatur molestias voluptatum adipisci repellat ullam. <div class="buttonsControl">
-                 <button class="editPost">Edit</button><button class="deletePost">Delete</button>
-            </div></p>
-        </li> -->
-      </ul>
+      <ul id="blogPostLists"></ul>
     </div>
   </body>
 </html>

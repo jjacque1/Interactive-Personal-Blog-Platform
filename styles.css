@@ -1,41 +1,65 @@
 #postForm {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
 }
 
 textarea {
-    width: 180px;
-    height: 80px;
+  width: 180px;
+  height: 80px;
 }
 
-li{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    width: 350px;
-    border: 2px solid #ddd;
-    padding: 16px;
+li {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 8px;
+  flex-direction: column;
+  width: 350px;
+  border: 2px solid #ddd;
+  padding: 16px;
 }
 
 input {
-    width: 180px;
-    margin-bottom: 4px;
+  width: 180px;
+  margin-bottom: 4px;
 }
 
-.template-para {
-    text-align: center;
+button {
+  margin: 8px;
+  padding: 8px 16px;
 }
 
-.template-para {
+#blogPostLists {
     display: flex;
+    justify-content: center;
+    align-items: center;
+   flex-wrap: wrap;
+}
+
+.input-control {
+    display: flex;
+    flex-direction: column;
     justify-content: center;
     align-items: center;
 }
 
-button {
-    margin: 8px;
-    padding: 8px 16px;
+.input-control input:focus, textarea:focus{
+    outline: 0;
+}
+
+.input-control.success input {
+    border-color: #09c372;
+}
+
+.input-control.error input, .input-control.error textarea {
+    border-color: #ff3860;
+}
+
+.input-control .error {
+    color: #ff3860;
+    font-size: 14px;
+    height: 16px;
 }
