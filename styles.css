@@ -1,0 +1,41 @@
+#postForm {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+textarea {
+    width: 180px;
+    height: 80px;
+}
+
+li{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 350px;
+    border: 2px solid #ddd;
+    padding: 16px;
+}
+
+input {
+    width: 180px;
+    margin-bottom: 4px;
+}
+
+.template-para {
+    text-align: center;
+}
+
+.template-para {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    margin: 8px;
+    padding: 8px 16px;
+}
