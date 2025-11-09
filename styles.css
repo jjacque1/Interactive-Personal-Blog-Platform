@@ -10,6 +10,10 @@ textarea {
   height: 80px;
 }
 
+p {
+    text-align: center;
+}
+
 li {
   display: flex;
   justify-content: center;
@@ -46,11 +50,11 @@ button {
     align-items: center;
 }
 
-.input-control input:focus, textarea:focus{
+.input-control input:focus, .input-control textarea:focus{
     outline: 0;
 }
 
-.input-control.success input {
+.input-control.success input, .input-control.success textarea{
     border-color: #09c372;
 }
 
