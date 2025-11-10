@@ -9,12 +9,14 @@
   </head>
   <body>
     <div class="postContainer">
+      <!-- ====================== POST FORM SECTION ====================== -->
       <form action="" id="postForm">
-        
+        <!-- ========== TITLE INPUT FIELD ========== -->
         <div class="input-control">
           <input type="text" id="title" placeholder="Title" />
           <span class="error"></span>
         </div>
+        <!-- ========== POST CONTENT TEXTAREA ========== -->
         <div class="input-control">
           <textarea
             name="content"
@@ -23,9 +25,11 @@
           ></textarea>
           <span class="error"></span>
         </div>
+        <!-- ========== ADD POST BUTTON ========== -->
         <button id="addPostBtn">Add Post</button>
       </form>
     </div>
+    <!-- ====================== BLOG POST LIST SECTION ====================== -->
     <div id="blogPostListContainer">
       <ul id="blogPostLists"></ul>
     </div>

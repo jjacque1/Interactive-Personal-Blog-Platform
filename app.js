@@ -11,7 +11,7 @@ let savedPosts = []; // Initializes an empty array to store blog post objects in
 // ---------------- Prevent default form submit ----------------
 blogPostForm.addEventListener("submit", (event) => {
   event.preventDefault(); // Prevents the default form submission which would reload the page.
-});
+});   
 
 // ---------------- Load posts from localStorage ----------------
 window.addEventListener("DOMContentLoaded", () => {
@@ -53,9 +53,9 @@ addPostButton.addEventListener("click", (event) => {
     return; //and stop execution
   }
 
-  const postTitle = blogTitleInput.value.trim(); // Gets the title value from the input and trims any leading/trailing spaces.
+  const postTitle = blogTitleInput.value.trim(); // Gets the title value from the input and trims any spaces.
 
-  const postContent = blogContentInput.value.trim(); // Gets the content value from the textarea and trims any leading/trailing spaces.
+  const postContent = blogContentInput.value.trim(); // Gets the content value from the textarea and trims any spaces.
 
   // Create a new post object
   const newPost = {
